@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: { card: "summary_large_image" },
+  verification: { google: "AEgmCYVPPPzaLNfVXyhW-SSVypX9FnB_T_yUS-B1BHE" },
 };
 
 export const viewport: Viewport = {
