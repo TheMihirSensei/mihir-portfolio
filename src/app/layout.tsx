@@ -16,7 +16,7 @@ const code = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(`https://${profile.domain}`),
+  metadataBase: new URL(profile.siteUrl),
   title: `${profile.name} · ${profile.role}`,
   description: profile.pitch,
   openGraph: {

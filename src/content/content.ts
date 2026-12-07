@@ -16,6 +16,8 @@ export type Profile = {
   availabilityNote: string;
   email: string;
   domain: string;
+  /** Canonical live URL (no trailing slash): used for sitemap, robots and absolute metadata URLs. */
+  siteUrl: string;
   resumeUrl: string;
   photo?: string; // put an image in /public and reference it, e.g. "/me.jpg"
   /** Where to focus the photo crop (x% y%) and how much to zoom in. */
@@ -85,6 +87,7 @@ export const profile: Profile = {
   availabilityNote: "Open to new opportunities",
   email: "mihirsidhdhapura41@gmail.com",
   domain: "mihir.dev",
+  siteUrl: "https://mihir-portfolio.mihirsidhdhapura41.workers.dev",
   resumeUrl: "/mihir_sidhdhapura_resume.pdf",
   photo: "/profile.jpg",
   photoFocus: { x: 45, y: 68, zoom: 1.9 },
