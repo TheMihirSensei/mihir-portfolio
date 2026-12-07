@@ -6,7 +6,10 @@
 	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
 	"assets": {
 		"directory": ".open-next/assets",
-		"binding": "ASSETS"
+		"binding": "ASSETS",
+		// Serve /foo.html as-is (no redirect to /foo); Google Search Console
+		// file verification needs the exact .html URL to return 200
+		"html_handling": "none"
 	},
 	"services": [
 		{
